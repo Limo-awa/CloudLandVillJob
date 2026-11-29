@@ -21,4 +21,4 @@ Server operators can inspect a villager's Bed, MeetingArea, and Jobsite bindings
 
 The proposed write path is limited to a loaded villager and a valid Jobsite block in its village. It should use the engine's assignment and persistence logic so ownership and profession stay consistent. Bed and MeetingArea are intentionally read-only. The mod does not edit the world database offline.
 # CloudLandVillJob
-Documentation for VillJob, a closed-source LeviLamina mod that inspects villager jobsite bindings on Minecraft Bedrock Dedicated Server.
+Documentation for VillJob, a LeviLamina mod that inspects villager jobsite bindings on Minecraft Bedrock Dedicated Server.
